@@ -5,5 +5,7 @@ We will be using OpenCV 3 in Ubuntu 16.04. A good installation tutorial can be f
 ## Basics
 Alsways include the header `#include "opencv2/core.hpp"`. Other common headers are:
 `#include "opencv2/omproc.hpp"`
+
 `#include "opencv2/highgui.hpp"`
+
 `#include "opencv2/objdetect.hpp"`
