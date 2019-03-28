@@ -3,11 +3,12 @@ This page explains the basics of OpenCV. For a more advanced features, check out
 ## Installation
 We will be using OpenCV 3 in Ubuntu 16.04. A good installation tutorial can be found at [Install OpenCV 3.4.4](https://www.learnopencv.com/install-opencv-3-4-4-on-ubuntu-16-04/). Currently there is no fast way to install OpenCV. If you find a better tutorial feel free to use it as long as its for OpenCV 3.
 ## Display Input
-OpenCV contains tools used for image processing. Input can be taken from either a live video feed or from a saved video/image. For video input, each frame is processed at separately.
+OpenCV contains tools used for image processing. Input can be taken from either a live video feed or from a saved video/image. For video input, each frame is processed separately.
 
 The following takes a live video feed and displays it.
 
-```c++#include "opencv2/videoio.hpp"
+```c++
+#include "opencv2/videoio.hpp"
 #include "opencv2/highgui.hpp"
 
 int main(int argc, char** argv)
@@ -23,12 +24,6 @@ int main(int argc, char** argv)
     return 0;
 }
 ```
-
-Common headers are:
-* `#include "opencv2/videoio.hpp"`
-* `#include "opencv2/omproc.hpp"`
-* `#include "opencv2/highgui.hpp"`
-* `#include "opencv2/objdetect.hpp"`
-* `#include "opencv2/core.hpp"`
+* `cv::VideoCapture src(0)` takes video input from 0 and stores its reference in src. 0 refers to the default camera on your device, normally a webcam. Use src("path_to_file") to take input from a saved file.  
 
 
