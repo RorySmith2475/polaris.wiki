@@ -24,6 +24,7 @@ int main(int argc, char** argv)
     return 0;
 }
 ```
-* `cv::VideoCapture src(0)` takes video input from 0 and stores its reference in src. 0 refers to the default camera on your device, normally a webcam. Use src("path_to_file") to take input from a saved file.  
+* `cv::VideoCapture src(0)` takes video input from 0 and stores its reference in src. 0 refers to the default camera on your device, normally a webcam. Use src("path_to_file") to take input from a saved file.
+* `cv::Mat frame`. Mat is an OpenCV data type used to store a single image. For more information on Mat, visit [Mat - The Basic Image Container](https://docs.opencv.org/2.4.13.7/doc/tutorials/core/mat_the_basic_image_container/mat_the_basic_image_container.html)  
 
 
