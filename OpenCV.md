@@ -7,8 +7,7 @@ OpenCV contains tools used for image processing. Input can be taken from either 
 
 The following takes a live video feed and displays it.
 
-`
-
+```c++
 #include "opencv2/videoio.hpp"
 #include "opencv2/highgui.hpp"
 
@@ -24,8 +23,7 @@ int main(int argc, char** argv)
     }
     return 0;
 }
-
-`
+```
 
 Common headers are:
 * `#include "opencv2/videoio.hpp"`
